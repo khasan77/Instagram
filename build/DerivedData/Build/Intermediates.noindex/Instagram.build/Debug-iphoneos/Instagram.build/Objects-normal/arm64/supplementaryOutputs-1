@@ -1,0 +1,48 @@
+"/Users/khasanmagomedov/Desktop/Instagram/Instagram/Profile/Forms/ProfileInfoView.swift":
+  diagnostics: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileInfoView.dia"
+  swift-dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileInfoView.swiftdeps"
+  dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileInfoView.d"
+  const-values: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileInfoView.swiftconstvalues"
+  object: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileInfoView.o"
+"/Users/khasanmagomedov/Desktop/Instagram/Instagram/UI Components/Colors.swift":
+  object: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/Colors.o"
+  dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/Colors.d"
+  diagnostics: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/Colors.dia"
+  const-values: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/Colors.swiftconstvalues"
+  swift-dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/Colors.swiftdeps"
+"/Users/khasanmagomedov/Desktop/Instagram/Instagram/UI Components/TitleSubtitleView.swift":
+  swift-dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/TitleSubtitleView.swiftdeps"
+  object: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/TitleSubtitleView.o"
+  dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/TitleSubtitleView.d"
+  diagnostics: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/TitleSubtitleView.dia"
+  const-values: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/TitleSubtitleView.swiftconstvalues"
+"/Users/khasanmagomedov/Desktop/Instagram/Instagram/MainTabBarController.swift":
+  const-values: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/MainTabBarController.swiftconstvalues"
+  dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/MainTabBarController.d"
+  diagnostics: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/MainTabBarController.dia"
+  swift-dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/MainTabBarController.swiftdeps"
+  object: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/MainTabBarController.o"
+"/Users/khasanmagomedov/Desktop/Instagram/Instagram/AppDelegate.swift":
+  const-values: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/AppDelegate.swiftconstvalues"
+  object: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/AppDelegate.o"
+  swift-dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/AppDelegate.swiftdeps"
+  dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/AppDelegate.d"
+  diagnostics: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/AppDelegate.dia"
+"/Users/khasanmagomedov/Desktop/Instagram/Instagram/Profile/ProfileTab/ProfileContainerViewController.swift":
+  const-values: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileContainerViewController.swiftconstvalues"
+  dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileContainerViewController.d"
+  object: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileContainerViewController.o"
+  swift-dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileContainerViewController.swiftdeps"
+  diagnostics: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileContainerViewController.dia"
+"/Users/khasanmagomedov/Desktop/Instagram/Instagram/Profile/Forms/ProfileButtonsView.swift":
+  object: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileButtonsView.o"
+  swift-dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileButtonsView.swiftdeps"
+  diagnostics: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileButtonsView.dia"
+  const-values: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileButtonsView.swiftconstvalues"
+  dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileButtonsView.d"
+"/Users/khasanmagomedov/Desktop/Instagram/Instagram/SceneDelegate.swift":
+  object: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/SceneDelegate.o"
+  const-values: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/SceneDelegate.swiftconstvalues"
+  swift-dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/SceneDelegate.swiftdeps"
+  dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/SceneDelegate.d"
+  diagnostics: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/SceneDelegate.dia"

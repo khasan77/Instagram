@@ -1,0 +1,68 @@
+{
+  "buildCommand" : {
+    "command" : "build",
+    "skipDependencies" : false,
+    "style" : "buildOnly"
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "8d432971bf9d0cc7d1331bf9839d398975409c6380b048a437c92c2897f2e7d4"
+    }
+  ],
+  "containerPath" : "/Users/khasanmagomedov/Desktop/Instagram/Instagram.xcodeproj",
+  "continueBuildingAfterErrors" : false,
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "activeArchitecture" : "undefined_arch",
+    "activeRunDestination" : {
+      "disableOnlyActiveArch" : true,
+      "platform" : "iphoneos",
+      "sdk" : "iphoneos17.2",
+      "sdkVariant" : "iphoneos",
+      "supportedArchitectures" : [
+        "armv4t",
+        "armv5",
+        "armv6",
+        "armv7",
+        "armv7f",
+        "armv7s",
+        "armv7k",
+        "arm64",
+        "arm64e"
+      ],
+      "targetArchitecture" : "undefined_arch"
+    },
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex",
+      "buildProductsPath" : "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Products",
+      "derivedDataPath" : "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData",
+      "indexDataStoreFolderPath" : "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Index.noindex/PrecompiledHeaders",
+      "pchPath" : "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders"
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "commandLine" : {
+        "table" : {
+
+        }
+      },
+      "synthesized" : {
+        "table" : {
+          "ACTION" : "build",
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "NO"
+        }
+      }
+    }
+  },
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}

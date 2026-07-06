@@ -1,0 +1,48 @@
+"/Users/khasanmagomedov/Desktop/Instagram/Instagram/Register/RegisterView.swift":
+  const-values: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterView.swiftconstvalues"
+  dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterView.d"
+  object: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterView.o"
+  swift-dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterView.swiftdeps"
+  diagnostics: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterView.dia"
+"/Users/khasanmagomedov/Desktop/Instagram/Instagram/Profile/Forms/ProfileStatsView.swift":
+  const-values: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileStatsView.swiftconstvalues"
+  object: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileStatsView.o"
+  dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileStatsView.d"
+  diagnostics: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileStatsView.dia"
+  swift-dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileStatsView.swiftdeps"
+"/Users/khasanmagomedov/Desktop/Instagram/Instagram/Profile/Forms/ProfileHeaderView.swift":
+  diagnostics: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileHeaderView.dia"
+  object: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileHeaderView.o"
+  const-values: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileHeaderView.swiftconstvalues"
+  dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileHeaderView.d"
+  swift-dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileHeaderView.swiftdeps"
+"/Users/khasanmagomedov/Desktop/Instagram/Instagram/Profile/ProfileTab/ProfileTagsViewController.swift":
+  swift-dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileTagsViewController.swiftdeps"
+  dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileTagsViewController.d"
+  diagnostics: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileTagsViewController.dia"
+  object: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileTagsViewController.o"
+  const-values: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileTagsViewController.swiftconstvalues"
+"/Users/khasanmagomedov/Desktop/Instagram/Instagram/ComponentMetrics.swift":
+  swift-dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ComponentMetrics.swiftdeps"
+  diagnostics: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ComponentMetrics.dia"
+  const-values: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ComponentMetrics.swiftconstvalues"
+  object: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ComponentMetrics.o"
+  dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ComponentMetrics.d"
+"/Users/khasanmagomedov/Desktop/Instagram/Instagram/Login/LoginFormView.swift":
+  object: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/LoginFormView.o"
+  const-values: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/LoginFormView.swiftconstvalues"
+  swift-dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/LoginFormView.swiftdeps"
+  dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/LoginFormView.d"
+  diagnostics: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/LoginFormView.dia"
+"/Users/khasanmagomedov/Desktop/Instagram/Instagram/Profile/ProfileTab/ProfilePostsViewController.swift":
+  const-values: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfilePostsViewController.swiftconstvalues"
+  dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfilePostsViewController.d"
+  diagnostics: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfilePostsViewController.dia"
+  object: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfilePostsViewController.o"
+  swift-dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfilePostsViewController.swiftdeps"
+"/Users/khasanmagomedov/Desktop/Instagram/Instagram/Profile/ProfileView.swift":
+  object: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileView.o"
+  swift-dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileView.swiftdeps"
+  const-values: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileView.swiftconstvalues"
+  dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileView.d"
+  diagnostics: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/ProfileView.dia"

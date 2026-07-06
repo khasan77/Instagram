@@ -1,0 +1,42 @@
+"/Users/khasanmagomedov/Desktop/Instagram/Instagram/Register/RegisterFormView.swift":
+  diagnostics: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterFormView.dia"
+  object: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterFormView.o"
+  dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterFormView.d"
+  const-values: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterFormView.swiftconstvalues"
+  swift-dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterFormView.swiftdeps"
+"/Users/khasanmagomedov/Desktop/Instagram/Instagram/Register/RegisterFooterView.swift":
+  const-values: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterFooterView.swiftconstvalues"
+  diagnostics: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterFooterView.dia"
+  dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterFooterView.d"
+  swift-dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterFooterView.swiftdeps"
+  object: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterFooterView.o"
+"/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/DerivedSources/GeneratedAssetSymbols.swift":
+  const-values: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues"
+  diagnostics: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/GeneratedAssetSymbols.dia"
+  swift-dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps"
+  object: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/GeneratedAssetSymbols.o"
+  dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/GeneratedAssetSymbols.d"
+"/Users/khasanmagomedov/Desktop/Instagram/Instagram/Register/RegisterViewModel.swift":
+  swift-dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterViewModel.swiftdeps"
+  dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterViewModel.d"
+  diagnostics: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterViewModel.dia"
+  object: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterViewModel.o"
+  const-values: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterViewModel.swiftconstvalues"
+"/Users/khasanmagomedov/Desktop/Instagram/Instagram/UI Components/OrSeparatorRowView.swift":
+  object: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/OrSeparatorRowView.o"
+  swift-dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/OrSeparatorRowView.swiftdeps"
+  diagnostics: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/OrSeparatorRowView.dia"
+  dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/OrSeparatorRowView.d"
+  const-values: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/OrSeparatorRowView.swiftconstvalues"
+"/Users/khasanmagomedov/Desktop/Instagram/Instagram/Register/RegisterViewController.swift":
+  dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterViewController.d"
+  swift-dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterViewController.swiftdeps"
+  diagnostics: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterViewController.dia"
+  const-values: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterViewController.swiftconstvalues"
+  object: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterViewController.o"
+"/Users/khasanmagomedov/Desktop/Instagram/Instagram/Register/RegisterHeaderView.swift":
+  dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterHeaderView.d"
+  const-values: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterHeaderView.swiftconstvalues"
+  swift-dependencies: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterHeaderView.swiftdeps"
+  diagnostics: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterHeaderView.dia"
+  object: "/Users/khasanmagomedov/Desktop/Instagram/build/DerivedData/Build/Intermediates.noindex/Instagram.build/Debug-iphoneos/Instagram.build/Objects-normal/arm64/RegisterHeaderView.o"
